@@ -1,0 +1,11 @@
+```python
+import random
+
+questions = ["What is the capital city of France?", "How many continents are there in the world?", "Who wrote the famous play 'Romeo and Juliet'?", "What is the chemical symbol for gold?", "Which planet is known as the Red Planet?"]
+answers = ["Paris", "7", "William Shakespeare", "Au", "Mars"]
+
+random_index = random.randint(0, len(questions) - 1)
+
+print("Question: " + questions[random_index])
+print("Answer: " + answers[random_index])
+```
